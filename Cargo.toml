@@ -1,0 +1,11 @@
+[package]
+name = "fastzip"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+clap = { version = "4", features = ["derive"] }
+crc32fast = "1.5.6"
+libc = "0.2.191"
+zip = { version = "2", default-features = false, features = ["deflate"] }
