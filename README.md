@@ -67,7 +67,12 @@ fastzip release-v3.zip --templ ./extracted-v1 --out ./work
 cargo test
 cargo fmt
 cargo clippy
+
+# Benchmark against Info-ZIP unzip using local files (all <= 30 MiB)
+python3 bench/benchmark.py --trials 3
 ```
+
+Benchmark results are in [`bench/RESULTS.md`](bench/RESULTS.md).
 
 ## Current scope
 

@@ -1,0 +1,338 @@
+{
+  "trials": 3,
+  "max_file_size_bytes": 31457280,
+  "fastzip": "/root/fastzip/target/release/fastzip",
+  "unzip": "/data/data/com.termux/files/usr/bin/unzip",
+  "archives": {
+    "small_deflate": {
+      "path": "small_deflate.zip",
+      "archive_bytes": 576683,
+      "uncompressed_bytes": 2027805,
+      "files": 300,
+      "symlinks": 0
+    },
+    "small_stored": {
+      "path": "small_stored.zip",
+      "archive_bytes": 2066653,
+      "uncompressed_bytes": 2027805,
+      "files": 300,
+      "symlinks": 0
+    },
+    "large_deflate": {
+      "path": "large_deflate.zip",
+      "archive_bytes": 17773748,
+      "uncompressed_bytes": 53483132,
+      "files": 3,
+      "symlinks": 0
+    },
+    "mixed_deflate": {
+      "path": "mixed_deflate.zip",
+      "archive_bytes": 9918007,
+      "uncompressed_bytes": 29451024,
+      "files": 36,
+      "symlinks": 0
+    },
+    "small_v1": {
+      "path": "small_v1.zip",
+      "archive_bytes": 576683,
+      "uncompressed_bytes": 2027805,
+      "files": 300,
+      "symlinks": 0
+    },
+    "small_v2": {
+      "path": "small_v2.zip",
+      "archive_bytes": 632120,
+      "uncompressed_bytes": 1888921,
+      "files": 304,
+      "symlinks": 0
+    }
+  },
+  "v2_delta": {
+    "deleted": 30,
+    "changed": 14,
+    "added": 34,
+    "unchanged": 256
+  },
+  "results": [
+    {
+      "dataset": "small_many",
+      "case": "fresh_extract_deflate",
+      "tool": "fastzip",
+      "median": 1.456141922972165,
+      "mean": 1.5207351280065875,
+      "min": 1.2949886150308885,
+      "max": 1.8110748460167088,
+      "samples": [
+        1.8110748460167088,
+        1.2949886150308885,
+        1.456141922972165
+      ]
+    },
+    {
+      "dataset": "small_many",
+      "case": "fresh_extract_deflate",
+      "tool": "unzip",
+      "median": 2.5468525390024297,
+      "mean": 2.5566829746821895,
+      "min": 2.5093370000249706,
+      "max": 2.6138593850191683,
+      "samples": [
+        2.6138593850191683,
+        2.5468525390024297,
+        2.5093370000249706
+      ]
+    },
+    {
+      "dataset": "small_many",
+      "case": "fresh_extract_stored",
+      "tool": "fastzip",
+      "median": 0.7406283079762943,
+      "mean": 1.0725380516572234,
+      "min": 0.6001686159870587,
+      "max": 1.8768172310083173,
+      "samples": [
+        1.8768172310083173,
+        0.7406283079762943,
+        0.6001686159870587
+      ]
+    },
+    {
+      "dataset": "small_many",
+      "case": "fresh_extract_stored",
+      "tool": "unzip",
+      "median": 0.8950065379613079,
+      "mean": 0.9038037180046862,
+      "min": 0.8940615390310995,
+      "max": 0.922343077021651,
+      "samples": [
+        0.8940615390310995,
+        0.8950065379613079,
+        0.922343077021651
+      ]
+    },
+    {
+      "dataset": "large",
+      "case": "fresh_extract_deflate",
+      "tool": "fastzip",
+      "median": 0.456033922964707,
+      "mean": 0.4479968973125021,
+      "min": 0.43043853901326656,
+      "max": 0.4575182299595326,
+      "samples": [
+        0.456033922964707,
+        0.43043853901326656,
+        0.4575182299595326
+      ]
+    },
+    {
+      "dataset": "large",
+      "case": "fresh_extract_deflate",
+      "tool": "unzip",
+      "median": 1.0185735389823094,
+      "mean": 0.9920236926409416,
+      "min": 0.8957956919912249,
+      "max": 1.0617018469492905,
+      "samples": [
+        0.8957956919912249,
+        1.0617018469492905,
+        1.0185735389823094
+      ]
+    },
+    {
+      "dataset": "mixed",
+      "case": "fresh_extract_deflate",
+      "tool": "fastzip",
+      "median": 0.26297076902119443,
+      "mean": 0.2633864873399337,
+      "min": 0.2622473849914968,
+      "max": 0.2649413080071099,
+      "samples": [
+        0.26297076902119443,
+        0.2649413080071099,
+        0.2622473849914968
+      ]
+    },
+    {
+      "dataset": "mixed",
+      "case": "fresh_extract_deflate",
+      "tool": "unzip",
+      "median": 0.4713040000060573,
+      "mean": 0.5761805899868099,
+      "min": 0.46528153895633295,
+      "max": 0.7919562309980392,
+      "samples": [
+        0.4713040000060573,
+        0.46528153895633295,
+        0.7919562309980392
+      ]
+    },
+    {
+      "dataset": "small_many",
+      "case": "re_extract_same_archive",
+      "tool": "fastzip_default",
+      "median": 1.6186196919879876,
+      "mean": 1.6830683076598991,
+      "min": 1.387771692010574,
+      "max": 2.042813538981136,
+      "samples": [
+        2.042813538981136,
+        1.387771692010574,
+        1.6186196919879876
+      ]
+    },
+    {
+      "dataset": "small_many",
+      "case": "re_extract_same_archive",
+      "tool": "fastzip_skip_identical",
+      "median": 1.6610756919835694,
+      "mean": 1.6257302819867618,
+      "min": 1.5400553839863278,
+      "max": 1.6760597699903883,
+      "samples": [
+        1.6610756919835694,
+        1.5400553839863278,
+        1.6760597699903883
+      ]
+    },
+    {
+      "dataset": "small_many",
+      "case": "re_extract_same_archive",
+      "tool": "unzip_overwrite",
+      "median": 2.014540000993293,
+      "mean": 2.0113639236660674,
+      "min": 1.7466662310180254,
+      "max": 2.272885538986884,
+      "samples": [
+        1.7466662310180254,
+        2.014540000993293,
+        2.272885538986884
+      ]
+    },
+    {
+      "dataset": "large",
+      "case": "re_extract_same_archive",
+      "tool": "fastzip_default",
+      "median": 0.4317901539616287,
+      "mean": 0.4333206669931921,
+      "min": 0.3868631540099159,
+      "max": 0.4813086930080317,
+      "samples": [
+        0.4317901539616287,
+        0.4813086930080317,
+        0.3868631540099159
+      ]
+    },
+    {
+      "dataset": "large",
+      "case": "re_extract_same_archive",
+      "tool": "fastzip_skip_identical",
+      "median": 0.046210154017899185,
+      "mean": 0.044583641341887414,
+      "min": 0.04003530804766342,
+      "max": 0.04750546196009964,
+      "samples": [
+        0.04750546196009964,
+        0.04003530804766342,
+        0.046210154017899185
+      ]
+    },
+    {
+      "dataset": "large",
+      "case": "re_extract_same_archive",
+      "tool": "unzip_overwrite",
+      "median": 0.824284614995122,
+      "mean": 0.7776422819976384,
+      "min": 0.6748890000162646,
+      "max": 0.8337532309815288,
+      "samples": [
+        0.6748890000162646,
+        0.824284614995122,
+        0.8337532309815288
+      ]
+    },
+    {
+      "dataset": "small_many",
+      "case": "incremental_update_v1_to_v2",
+      "tool": "fastzip_default",
+      "median": 1.3808962310431525,
+      "mean": 1.6118292820368272,
+      "min": 1.2581759230233729,
+      "max": 2.1964156920439564,
+      "samples": [
+        1.2581759230233729,
+        2.1964156920439564,
+        1.3808962310431525
+      ]
+    },
+    {
+      "dataset": "small_many",
+      "case": "incremental_update_v1_to_v2",
+      "tool": "fastzip_skip_identical",
+      "median": 1.8689815379912034,
+      "mean": 1.8696365383414861,
+      "min": 1.8310403840150684,
+      "max": 1.9088876930181868,
+      "samples": [
+        1.8310403840150684,
+        1.8689815379912034,
+        1.9088876930181868
+      ]
+    },
+    {
+      "dataset": "small_many",
+      "case": "incremental_update_v1_to_v2",
+      "tool": "unzip_clean_reextract",
+      "median": 2.3381396919721738,
+      "mean": 2.296193128315887,
+      "min": 1.994507999974303,
+      "max": 2.5559316930011846,
+      "samples": [
+        2.3381396919721738,
+        2.5559316930011846,
+        1.994507999974303
+      ]
+    },
+    {
+      "dataset": "small_many",
+      "case": "first_run_from_populated_template",
+      "tool": "fastzip_template_copy_default",
+      "median": 5.112153308000416,
+      "mean": 5.348712743648018,
+      "min": 5.028336307965219,
+      "max": 5.905648614978418,
+      "samples": [
+        5.028336307965219,
+        5.112153308000416,
+        5.905648614978418
+      ]
+    },
+    {
+      "dataset": "small_many",
+      "case": "first_run_from_populated_template",
+      "tool": "fastzip_template_copy_skip",
+      "median": 5.628238462028094,
+      "mean": 5.5560326160048135,
+      "min": 5.392586770001799,
+      "max": 5.647272615984548,
+      "samples": [
+        5.647272615984548,
+        5.392586770001799,
+        5.628238462028094
+      ]
+    },
+    {
+      "dataset": "small_many",
+      "case": "first_run_from_populated_template",
+      "tool": "unzip_clean_reextract",
+      "median": 2.452290154004004,
+      "mean": 2.4331340766705885,
+      "min": 2.1412824610015377,
+      "max": 2.7058296150062233,
+      "samples": [
+        2.7058296150062233,
+        2.1412824610015377,
+        2.452290154004004
+      ]
+    }
+  ]
+}
